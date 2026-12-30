@@ -1,0 +1,1 @@
+{"args": {"mode": "known", "seed": 0, "geom": "wide", "fam": "measured", "N": 256, "bs": 2, "iters": 400, "lr": 0.001, "width": 32, "K": 4, "init": "ckpt/known_s0.pt", "out": "ckpt", "tag": "known_meas", "no_precond": false, "threads": 1}, "hist": [0.017225140891969203, 0.0174284548824653, 0.016505387630313634, 0.0158985857013613], "params": 159637, "seconds": 1183.1637897491455}
